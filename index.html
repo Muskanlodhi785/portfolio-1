@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <title>portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="body">
+    <header>
+        <h1>Portf<span>olio</span></h1>
+ 
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">projects</a></li>
+            <div id="formContainer"></div>
+            <button id="contact" onclick="openForm()">contact us</button>
+            </ul>
+            
+           <div class="dropdown" id="dropdown">
+    <i id="close" class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="contact.html">contact</a></li>
+        
+    </ul>
+</div>
+
+<i id="nav" class="fa-solid fa-bars" onclick="toggleMenu()"></i>
+
+    </header>
+    <div class="parent">
+        <div class="left">
+            <img src="images/potfolio.jpeg" alt="">
+        </div>
+        <div class="right">
+            <h2>Hey I’m <span>Muskan</span></h2>
+            <h4>I’m a <span>developer</span></h4>
+            <p>A passionate learner exploring the world of web development.
+This portfolio reflects my progress and interest in<span> HTML, CSS, and JavaScript.</span>
+</p>
+<button id="hireBtn">💼 Hire Me</button>
+
+<p id="hirepara"></p>
+
+
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

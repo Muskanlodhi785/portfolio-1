@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:linear-gradient(to right,#fff,#fed3a5);
+}
+
+header {
+
+    padding: 20px;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 100px;
+}
+
+header h1 {
+    font-family: 'Georgia', serif;
+    font-size: 3rem;
+    font-weight: bold;
+    color: rgb(109, 67, 0);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+    letter-spacing: 1px;
+}
+
+h1 span {
+    color: rgb(160, 110, 50);
+    font-style: italic;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+
+
+}
+
+header ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+
+}
+
+header ul button {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(160, 110, 50);
+    color: white;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 150px;
+    height: 43px;
+    margin-left: 20px;
+
+}
+
+header ul button:hover {
+    background-color: rgb(190, 140, 79);
+}
+
+    #nav {
+        display: block;
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        font-size: 28px;
+        cursor: pointer;
+    }
+    #nav{
+        display:none;
+    }
+.dropdown{
+    position:fixed;
+    top:-100%;
+    left:0;
+    width:100%;
+    background:linear-gradient(
+        135deg,
+        rgba(255,239,220,0.95),
+        rgba(210,170,130,0.95),
+        rgba(160,110,50,0.95)
+    );
+    transition:.4s ease;
+    z-index:999;
+}
+
+.dropdown.active{ top:0; }
+
+.dropdown ul{
+    list-style:none;
+    padding:60px 0;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    align-items:center;
+}
+
+.dropdown ul li a{
+    text-decoration:none;
+    color:#000;
+    font-size:20px;
+    font-weight:600;
+}
+
+#close{
+    position:absolute;
+    top:25px;
+    right:30px;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.about{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:80px 20px;
+}
+
+.about-box{
+    max-width:850px;
+    background:rgba(255,255,255,0.7);
+    padding:50px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+.about-box h2{
+    font-size:2.8rem;
+    color:rgb(109,67,0);
+    margin-bottom:20px;
+}
+
+.about-box p{
+    font-size:1.2rem;
+    line-height:1.9;
+    color:#4b3b2a;
+    margin-bottom:15px;
+}
+
+.about-box span{
+    color:rgb(109,67,0);
+    font-weight:600;
+}
+header ul button {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(160, 110, 50);
+    color: white;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 150px;
+    height: 43px;
+    margin-left: 20px;
+
+}
+
+header ul button:hover {
+    background-color: rgb(190, 140, 79);
+}
+.contact-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.form-container {
+    background: rgba(255,255,255,0.85);
+    padding: 30px;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    position: relative;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    border: 1px solid rgb(109, 67, 0);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.form-container h1{
+    font-size: 30px;
+}
+#sendmsg {
+    margin-top: 15px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 20px;
+ border: 2px solid rgb(109, 67, 0);
+    color:white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+white-space: nowrap;
+}
+
+#sendmsg:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(109, 67, 0, 0.35);
+}
+
+@media(max-width:1024px){
+    header ul{display:none;}
+
+    #nav{display:block;}
+
+    header{padding:0 25px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Portf<span>olio</span></h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <div id="formContainer"></div>
+            <button id="contact" onclick="openForm()">contact us</button>
+    </ul>
+
+    <i id="nav" class="fa-solid fa-bars" onclick="toggleMenu()"></i>
+</header>
+
+<div class="dropdown" id="dropdown">
+    <i id="close" class="fa-solid fa-xmark" onclick="toggleMenu()"></i>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">projects</a></li>
+        <li><a href="contact.html">contact</a></li>
+    </ul>
+</div>
+
+<section class="about">
+    <div class="about-box">
+        <h2>About Me</h2>
+<p>
+    Hi! My name is <span>MUSKAN</span>. I am a passionate and motivated student
+    who is currently continuing her journey in the field of web development.
+</p>
+
+<p>
+    I have completed my <span>Matric</span> and I am currently studying in
+    <span>First Year</span>. Along with my college studies, I am also learning
+    <span>MERN Stack Development</span> from <span>SMIT</span>.
+</p>
+
+<p>
+    I have successfully completed <span>HTML, CSS, and JavaScript</span>.
+    At the moment, I am focusing on improving my JavaScript skills further
+    and learning advanced concepts to strengthen my foundation.
+</p>
+
+<p>
+    My career goal is to become a <span>professional and skilled Full Stack Developer</span>.
+    I am highly interested in building modern, responsive, and user-friendly web
+    applications and continuously enhancing my technical skills.
+</p>
+
+<p>
+    I am hardworking, eager to learn, and always open to new challenges that help
+    me grow both personally and professionally.
+</p>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
+</script>
+
+</body>
+</html>
